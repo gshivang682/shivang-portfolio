@@ -1,0 +1,480 @@
+{
+  "profile": {
+    "name": "Shivang Gupta",
+    "shortName": "SG",
+    "headline": "Performance Engineering Team Lead",
+    "heroTitleLine1": "Engineering performance.",
+    "heroTitleLine2": "Building intelligent solutions.",
+    "statusText": "Portfolio system online",
+    "summary": "Performance Engineering Team Lead building reliable, scalable systems, automation utilities and agentic AI experiences.",
+    "location": "Pune, Maharashtra, India",
+    "focusAreas": [
+      "Performance Engineering",
+      "Automation",
+      "Agentic AI"
+    ],
+    "profileImage": "assets/profile.jpg",
+    "hud": {
+      "subtitleLine1": "PERFORMANCE",
+      "subtitleLine2": "AI · AUTOMATION",
+      "labels": [
+        "APM",
+        "LOAD",
+        "AGENTS"
+      ]
+    }
+  },
+  "statistics": [
+    {
+      "value": "~7",
+      "label": "Years of experience"
+    },
+    {
+      "value": "20+",
+      "label": "Projects delivered"
+    },
+    {
+      "value": "80–85%",
+      "label": "Validation time reduced"
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I lead end-to-end performance engineering across web, mobile, APIs, microservices, SAP GUI and Excel add-in platforms. My work combines workload modelling, performance test execution, APM-led diagnostics, SLA validation, capacity analysis and stakeholder leadership.",
+      "I also build practical automation utilities and explore agentic AI systems that turn repetitive engineering workflows into faster, more dependable experiences."
+    ],
+    "principles": [
+      {
+        "number": "01",
+        "title": "Measure",
+        "description": "Translate business journeys into realistic workloads and meaningful success criteria."
+      },
+      {
+        "number": "02",
+        "title": "Diagnose",
+        "description": "Connect test results with application and infrastructure telemetry to isolate constraints."
+      },
+      {
+        "number": "03",
+        "title": "Automate",
+        "description": "Remove repetitive effort through reusable utilities, reporting and delivery pipelines."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "id": "performance-engineering",
+      "title": "Performance Engineering",
+      "icon": "performance",
+      "description": "Workload modelling, load, stress, endurance, failover, scalability, SLA validation and capacity planning.",
+      "technologies": [
+        "LoadRunner",
+        "JMeter",
+        "NeoLoad",
+        "BlazeMeter"
+      ]
+    },
+    {
+      "id": "observability",
+      "title": "Observability",
+      "icon": "observability",
+      "description": "APM-led bottleneck analysis across application, service, container and infrastructure layers.",
+      "technologies": [
+        "Datadog",
+        "Dynatrace",
+        "AppDynamics",
+        "ELK",
+        "AKS"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI & Automation",
+      "icon": "ai",
+      "description": "Agentic systems, workflow automation, engineering utilities and AI-assisted development.",
+      "technologies": [
+        "Python",
+        "Google ADK",
+        "Copilot",
+        "Power Automate"
+      ]
+    },
+    {
+      "id": "api-platforms",
+      "title": "APIs & Platforms",
+      "icon": "api",
+      "description": "API validation, microservices testing, diagnostics and enterprise application performance.",
+      "technologies": [
+        "Postman",
+        "Swagger",
+        "Fiddler",
+        "SAP GUI",
+        "Salesforce"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Accenture",
+      "location": "Pune",
+      "role": "Packaged App Development Team Lead",
+      "startDate": "December 2025",
+      "endDate": "Present",
+      "current": true,
+      "highlights": [
+        "Lead performance engineering for major e-commerce and SAP GUI application landscapes.",
+        "Design load, stress, endurance, failover and scalability tests across APIs, services and infrastructure.",
+        "Build reusable utilities that accelerate diagnostics, result comparison and reporting."
+      ]
+    },
+    {
+      "company": "NielsenIQ",
+      "location": "Pune",
+      "role": "Engineer → Software Test Engineer",
+      "startDate": "October 2022",
+      "endDate": "December 2025",
+      "current": false,
+      "highlights": [
+        "Expanded performance coverage for web and Excel add-in product channels.",
+        "Used AKS and Datadog telemetry to identify bottlenecks and validate capacity.",
+        "Led critical performance deliverables and received release-level recognition."
+      ]
+    },
+    {
+      "company": "Cognizant",
+      "location": "Pune",
+      "role": "Intern → Associate",
+      "startDate": "January 2020",
+      "endDate": "October 2022",
+      "current": false,
+      "highlights": [
+        "Delivered performance testing across more than 20 projects and five application categories.",
+        "Created LoadRunner scripts with correlation, parameterization, transactions and error handling.",
+        "Built Power Apps and Power BI solutions for infrastructure reservation and workflow reporting."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "multi-utility-hub",
+      "number": "01",
+      "title": "Multi Utility Hub",
+      "type": "API VALIDATION AUTOMATION",
+      "category": [
+        "Performance",
+        "Automation"
+      ],
+      "icon": "utility",
+      "featured": true,
+      "status": "Completed",
+      "description": "HAR comparison, JSON comparison and encoder/decoder utilities for cross-environment API validation, sequence analysis and Excel reporting.",
+      "impact": {
+        "value": "80–85%",
+        "label": "reduction in validation time"
+      },
+      "technologies": [
+        "Python",
+        "HAR",
+        "JSON",
+        "Excel",
+        "Regex"
+      ]
+    },
+    {
+      "id": "har-inspector",
+      "number": "02",
+      "title": "HAR Inspector",
+      "type": "API PERFORMANCE ANALYSIS",
+      "category": [
+        "Performance",
+        "Automation"
+      ],
+      "icon": "search",
+      "featured": false,
+      "status": "Completed",
+      "description": "Automated HAR extraction and reporting for methods, domains, URLs, status codes and request counts.",
+      "impact": {
+        "value": "~5 sec",
+        "label": "per user-flow analysis"
+      },
+      "technologies": [
+        "Automation",
+        "HTTP",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "jmeter-cicd",
+      "number": "03",
+      "title": "JMeter CI/CD Utility",
+      "type": "CONTINUOUS PERFORMANCE",
+      "category": [
+        "Performance",
+        "Automation"
+      ],
+      "icon": "pipeline",
+      "featured": false,
+      "status": "Completed",
+      "description": "A repeatable workflow for workload configuration, automated execution and user-friendly performance reports.",
+      "impact": null,
+      "technologies": [
+        "JMeter",
+        "CI/CD",
+        "Performance"
+      ]
+    },
+    {
+      "id": "loadrunner-results-comparison",
+      "number": "04",
+      "title": "LoadRunner Results Comparison",
+      "type": "RESULT ANALYTICS",
+      "category": [
+        "Performance",
+        "Analytics"
+      ],
+      "icon": "analytics",
+      "featured": false,
+      "status": "Completed",
+      "description": "Consolidates multiple runs and compares response time, throughput and SLA variation to accelerate regression analysis.",
+      "impact": null,
+      "technologies": [
+        "LoadRunner",
+        "Analytics",
+        "SLA"
+      ]
+    },
+    {
+      "id": "vm-auto-logoff",
+      "number": "05",
+      "title": "VM Auto Logoff",
+      "type": "RESOURCE AUTOMATION",
+      "category": [
+        "Automation"
+      ],
+      "icon": "monitor",
+      "featured": false,
+      "status": "Completed",
+      "description": "Automates logoff for shared scripting machines to improve utilization and remove repetitive monitoring.",
+      "impact": null,
+      "technologies": [
+        "Automation",
+        "Windows",
+        "Operations"
+      ]
+    },
+    {
+      "id": "jarvis-multi-agent",
+      "number": "06",
+      "title": "Jarvis Multi-Agent Assistant",
+      "type": "NEXT BUILD",
+      "category": [
+        "AI",
+        "Agentic AI",
+        "Automation"
+      ],
+      "icon": "agents",
+      "featured": false,
+      "status": "Planned",
+      "description": "A planned orchestration experience combining portfolio, recruitment, developer and utility agents in a Jarvis-inspired interface.",
+      "impact": null,
+      "technologies": [
+        "Google ADK",
+        "Python",
+        "Streamlit",
+        "Agents"
+      ]
+    }
+  ],
+  "recognition": [
+    {
+      "id": "client-champion",
+      "title": "Client Champion",
+      "subtitle": "FY26 ACE Award",
+      "icon": "trophy"
+    },
+    {
+      "id": "client-recognition",
+      "title": "Client Recognition",
+      "subtitle": "Single Instance delivery",
+      "icon": "star"
+    },
+    {
+      "id": "hero-discover",
+      "title": "Hero of Discover Release",
+      "subtitle": "2025",
+      "icon": "medal"
+    },
+    {
+      "id": "quality-month",
+      "title": "Quality Month Award",
+      "subtitle": "2024",
+      "icon": "quality"
+    },
+    {
+      "id": "bronze-award",
+      "title": "Bronze Award",
+      "subtitle": "Power App initiative",
+      "icon": "award"
+    },
+    {
+      "id": "interview-excellence",
+      "title": "Interview Excellence",
+      "subtitle": "Recognition",
+      "icon": "target"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "udacity-claude",
+      "issuer": "Udacity",
+      "issuerCode": "U",
+      "name": "Harness Engineering with Claude and Claude Code",
+      "url": "https://www.udacity.com/certificate/e/60336220-df4e-11f1-a628-1f48a9df0adb"
+    },
+    {
+      "id": "gemini-enterprise-deployment",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Certified Partner Specialist Gemini Enterprise Deployment",
+      "url": "https://www.credly.com/badges/33ccd54c-6d37-4270-83ec-18ab4aae42ae/linked_in_profile"
+    },
+    {
+      "id": "gemini-enterprise-agent-development",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Certified Partner Specialist Gemini Enterprise Agent Development",
+      "url": "http://credly.com/badges/77dc5a70-c7f3-40e9-89d5-e6ce6f7c87f3/linked_in_profile"
+    },
+    {
+      "id": "govern-agent-access",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Govern Agent Access with Gemini Platform",
+      "url": "https://www.credly.com/badges/220555e9-072e-4d65-86bb-6a0cb7da9a2e/linked_in_profile"
+    },
+    {
+      "id": "gemini-workspace-model-armor",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Deploy Gemini with Workspace Data Sources and Model Armor",
+      "url": "https://www.credly.com/badges/a724a2c6-0617-461b-8184-428990d08c51/linked_in_profile"
+    },
+    {
+      "id": "evaluate-adk",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Evaluate and Improve Agent Development Kit Agents",
+      "url": "https://www.credly.com/badges/cdd69bd3-39ed-4a09-af85-ab6eee5c35fe/linked_in_profile"
+    },
+    {
+      "id": "deploy-adk-agent",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Deploy an Agent with Agent Development Kit (ADK)",
+      "url": "https://www.credly.com/badges/e6ebe4a9-1019-4bba-9b22-38fd5969f830/linked_in_profile"
+    },
+    {
+      "id": "add-agents-gemini",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Add Agents to Gemini",
+      "url": "https://www.credly.com/badges/7ea31785-4997-4764-90f4-1fd0a504a016/linked_in_profile"
+    },
+    {
+      "id": "antigravity",
+      "issuer": "Google Cloud",
+      "issuerCode": "GC",
+      "name": "Accelerate Development with Antigravity",
+      "url": "https://www.credly.com/badges/7152ca19-0c41-4206-aa32-48617324487f/linked_in_profile"
+    },
+    {
+      "id": "reinvention-agentic-ai",
+      "issuer": "Accenture",
+      "issuerCode": "A",
+      "name": "Reinvention with Agentic AI",
+      "url": "https://www.credly.com/badges/38d2cec0-6e3f-4234-b6c8-5ced3191025a/linked_in_profile"
+    }
+  ],
+  "contact": {
+    "heading": "Let’s build something measurable, reliable and useful.",
+    "description": "Connect with me to discuss performance engineering, automation, agentic AI or technical collaboration.",
+    "email": {
+      "label": "Email me",
+      "url": "mailto:gshivang682@gmail.com"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shivang-gupta-b9b194182"
+    },
+    "github": {
+      "label": "GitHub",
+      "url": "https://github.com/gshivang682"
+    }
+  },
+  "jarvis": {
+    "name": "Jarvis Multi-Agent Assistant",
+    "status": "Planned",
+    "enabled": false,
+    "description": "A Jarvis-inspired multi-agent assistant.",
+    "plannedAgents": [
+      {
+        "id": "portfolio-agent",
+        "name": "Portfolio Agent",
+        "description": "Answers questions about public portfolio information."
+      },
+      {
+        "id": "recruitment-agent",
+        "name": "Recruitment Agent",
+        "description": "Supports synthetic recruitment workflows."
+      },
+      {
+        "id": "developer-agent",
+        "name": "Developer Agent",
+        "description": "Supports coding and debugging."
+      },
+      {
+        "id": "utility-agent",
+        "name": "Utility Agent",
+        "description": "Provides engineering utilities."
+      }
+    ],
+    "technologies": [
+      "Python",
+      "Google ADK",
+      "Streamlit"
+    ],
+    "portfolioLaunchUrl": ""
+  },
+  "site": {
+    "title": "Shivang Gupta | Performance Engineering & Agentic AI",
+    "description": "Shivang Gupta - Performance Engineering Team Lead, automation builder and agentic AI practitioner.",
+    "theme": "jarvis",
+    "lastUpdated": "2026-12-01",
+    "navigation": [
+      {
+        "label": "About",
+        "target": "#about"
+      },
+      {
+        "label": "Skills",
+        "target": "#skills"
+      },
+      {
+        "label": "Experience",
+        "target": "#experience"
+      },
+      {
+        "label": "Projects",
+        "target": "#projects"
+      },
+      {
+        "label": "Recognition",
+        "target": "#recognition"
+      },
+      {
+        "label": "Contact",
+        "target": "#contact"
+      }
+    ]
+  }
+}
